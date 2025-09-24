@@ -31,6 +31,10 @@
 
 - [폴더 구조](https://github.com/Team-3-2/Wine/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 
+## 자동화
+
+- [깃허브 액션](https://github.com/Team-3-2/Wine/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%95%A1%EC%85%98)
+
 ## 피드백
 
 - [멘토링 피드백](https://github.com/Team-3-2/Wine/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1)
