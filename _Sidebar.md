@@ -13,6 +13,14 @@
 
 - [프로젝트 관리](https://github.com/Team-3-2/Wine/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC)
 
+## 뽐내기
+
+- [준열](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%EC%A4%80%EC%97%B4)
+- [휘태](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%ED%9C%98%ED%83%9C)
+- [연수](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%EC%97%B0%EC%88%98)
+- [지권](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%EC%A7%80%EA%B6%8C)
+- [정훈](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%EC%A0%95%ED%9B%88)
+
 ## 컨벤션
 
 - [라벨](https://github.com/Team-3-2/Wine/wiki/%EB%9D%BC%EB%B2%A8-%EC%BB%A8%EB%B2%A4%EC%85%98)
@@ -22,3 +30,7 @@
 ## 폴더 구조
 
 - [폴더 구조](https://github.com/Team-3-2/Wine/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
+
+## 피드백
+
+- [멘토링](https://github.com/Team-3-2/Wine/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1)
