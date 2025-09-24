@@ -33,4 +33,4 @@
 
 ## 피드백
 
-- [멘토링](https://github.com/Team-3-2/Wine/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1)
+- [멘토링 피드백](https://github.com/Team-3-2/Wine/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1)
