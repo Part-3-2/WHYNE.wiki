@@ -20,7 +20,7 @@
         <div style="border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin: 10px; background: white;">
           <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Bat.png" width="80" height="80" alt="🦇"/>
           <div style="font-weight: bold; margin-bottom: 8px;"><a href="https://github.com/wlrnjs">서지권</a></div>
-          <img src="https://img.shields.io/badge/EEEE-5C0091?style=for-the-badge&logoColor=white" alt="EEEE"/>
+          <img src="https://img.shields.io/badge/INTJ-5C0091?style=for-the-badge&logoColor=white" alt="INTJ"/>
           <br><div style="margin-top: 5px;"><code>FE</code></div>
         </div>
       </td>
