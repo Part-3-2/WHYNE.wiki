@@ -1,4 +1,4 @@
-<img width="1200" height="300" alt="banner" src="https://github.com/user-attachments/assets/525e0d52-356c-4291-a4b5-5a5ea1f1348a" />
+<img width="100%" alt="banner" src="https://github.com/user-attachments/assets/0e0c3ab3-fc36-454d-9d10-e1e1380ea4e4" />
 
 ## 📖 프로젝트 소개
 
