@@ -1,3 +1,3 @@
 - [노션 바로가기](https://iamsuuya.notion.site/26923e7613b580d1b2aaecfa55c52ca1?v=26923e7613b5812ab6bb000c6c26422f&pvs=74)
-- [배포 바로가기](https://wine-phi-olive.vercel.app/)
+- [배포 바로가기]()
 - [스토리북 바로가기](https://www.chromatic.com/builds?appId=68d3998e0b054d1207706cbb)
