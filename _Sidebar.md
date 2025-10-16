@@ -15,10 +15,10 @@
 
 ## 뽐내기
 
-- [준열](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%EC%A4%80%EC%97%B4)
-- [휘태](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%ED%9C%98%ED%83%9C)
-- [연수](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%EC%97%B0%EC%88%98)
-- [지권](https://github.com/Team-3-2/Wine/wiki/%EB%BD%90%EB%82%B4%EA%B8%B0#%EC%A7%80%EA%B6%8C)
+- [준열](https://github.com/Team-3-2/WHYNE/wiki/%EC%A4%80%EC%97%B4)
+- [휘태](https://github.com/Team-3-2/WHYNE/wiki/%ED%9C%98%ED%83%9C)
+- [연수](https://github.com/Team-3-2/WHYNE/wiki/%EC%97%B0%EC%88%98)
+- [지권](https://github.com/Team-3-2/WHYNE/wiki/%EC%A7%80%EA%B6%8C)
 
 ## 컨벤션
 
