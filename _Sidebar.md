@@ -3,8 +3,11 @@
 - [프로젝트 소개](https://github.com/Team-3-2/Wine/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 - [프로젝트 목표](https://github.com/Team-3-2/Wine/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C)
 - [주요 기능](https://github.com/Team-3-2/WHYNE/wiki#-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
-- [Core Time](https://github.com/Team-3-2/Wine/wiki#core-time)
 - [팀원 소개](https://github.com/Team-3-2/Wine/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- [데일리 팀 스크럼](https://github.com/Team-3-2/WHYNE/wiki#-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Core Time](https://github.com/Team-3-2/Wine/wiki#core-time)
+
+
 
 ## 기술 스택
 
